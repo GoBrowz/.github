@@ -1,17 +1,17 @@
 # Browz
 
-[Browz](https://gobrowz.com) is an anti-detect browser for people and AI agents: isolated browser profiles with their own fingerprint, proxy, cookies and storage, and an MCP server built in.
+[Browz](https://gobrowz.com/?ref=gh-org) is an anti-detect browser for people and AI agents: isolated browser profiles with their own fingerprint, proxy, cookies and storage, and an MCP server built in.
 
 Free plan: 5 profiles, $0. Paid plans from $4.99/month.
 
 ## Start here
 
-- Website: [gobrowz.com](https://gobrowz.com)
-- Docs for AI agents: [gobrowz.com/docs/ai-agents](https://gobrowz.com/docs/ai-agents)
-- MCP tools reference: [gobrowz.com/docs/mcp-tools](https://gobrowz.com/docs/mcp-tools)
-- Local API: [gobrowz.com/docs/api](https://gobrowz.com/docs/api)
-- Research report: [What breaks AI browser agents](https://gobrowz.com/research/what-breaks-ai-browser-agents)
-- Free browser fingerprint test: [gobrowz.com/tools/browser-fingerprint-test](https://gobrowz.com/tools/browser-fingerprint-test)
+- Website: [gobrowz.com](https://gobrowz.com/?ref=gh-org)
+- Docs for AI agents: [gobrowz.com/docs/ai-agents](https://gobrowz.com/docs/ai-agents?ref=gh-org)
+- MCP tools reference: [gobrowz.com/docs/mcp-tools](https://gobrowz.com/docs/mcp-tools?ref=gh-org)
+- Local API: [gobrowz.com/docs/api](https://gobrowz.com/docs/api?ref=gh-org)
+- Research report: [What breaks AI browser agents](https://gobrowz.com/research/what-breaks-ai-browser-agents?ref=gh-org)
+- Free browser fingerprint test: [gobrowz.com/tools/browser-fingerprint-test](https://gobrowz.com/tools/browser-fingerprint-test?ref=gh-org)
 
 ## Repositories
 

@@ -1,6 +1,6 @@
 # Browz
 
-[Browz](https://gobrowz.com/?ref=gh-org) is a desktop browser with a built-in MCP server: many saved profiles, each with its own proxy, cookies and sign-ins, and keys that limit each agent to the profiles and sites you choose.
+[Browz](https://gobrowz.com/?ref=gh-org) is a desktop browser with a built-in MCP server: many saved profiles, each with its own proxy, cookies and sign-ins, and keys that limit each agent to chosen profiles.
 
 It is an anti-detect browser that people and AI agents share: sign in once by hand, and your agent can carry on in the same profile.
 

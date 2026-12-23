@@ -1,6 +1,8 @@
 # Browz
 
-[Browz](https://gobrowz.com/?ref=gh-org) is an anti-detect browser for people and AI agents: isolated browser profiles with their own fingerprint, proxy, cookies and storage, and an MCP server built in.
+[Browz](https://gobrowz.com/?ref=gh-org) is a desktop browser with a built-in MCP server: many saved profiles, each with its own proxy, cookies and sign-ins, and keys that limit each agent to the profiles and sites you choose.
+
+It is an anti-detect browser that people and AI agents share: sign in once by hand, and your agent can carry on in the same profile.
 
 Free plan: 5 profiles, $0. Paid plans from $4.99/month.
 
@@ -15,6 +17,7 @@ Free plan: 5 profiles, $0. Paid plans from $4.99/month.
 
 ## Repositories
 
+- [browz-mcp](https://github.com/GoBrowz/browz-mcp): the MCP launcher, `npx -y @browz/mcp`, with setup for Claude Code, Claude Desktop, Cursor and Codex.
 - [browz-agent-recipes](https://github.com/GoBrowz/browz-agent-recipes): MIT-licensed, copy-paste examples (Claude Code, Cursor, OpenAI Agents SDK, Playwright, Puppeteer, TypeScript SDK, Python, REST) and an agent skill.
 - [browz-agent-benchmark](https://github.com/GoBrowz/browz-agent-benchmark)
 - [awesome-browser-automation](https://github.com/GoBrowz/awesome-browser-automation)
@@ -22,7 +25,7 @@ Free plan: 5 profiles, $0. Paid plans from $4.99/month.
 
 ## MCP registries
 
-- Glama: [Browz MCP connector](https://glama.ai/mcp/connectors/com.gobrowz.mcp/browz)
+- Glama: [Browz MCP connector](https://glama.ai/mcp/connectors/com.gobrowz/browz)
 - Official MCP Registry: [`com.gobrowz/browz`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gobrowz/browz)
 
 ## Languages
